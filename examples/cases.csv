@@ -1,0 +1,25 @@
+id,potassium,egfr,illness,specimen,reconciliation,medications
+C01,4.6,48,no,clear,complete,
+C02,5.49,48,no,clear,complete,acei
+C03,5.50,48,no,clear,complete,acei
+C04,5.99,48,no,clear,complete,acei
+C05,6.00,48,no,clear,complete,acei
+C06,6.49,48,no,clear,complete,acei
+C07,6.50,48,no,clear,complete,acei
+C08,5.8,28,no,clear,complete,arb k-sparing
+C09,5.8,28,yes,clear,complete,arb k-sparing
+C10,6.7,28,yes,hemolyzed,partial,arb k-sparing
+C11,4.8,29,no,clear,complete,acei k-supplement
+C12,4.8,30,no,clear,complete,acei k-supplement
+C13,4.8,29,no,clear,complete,acei
+C14,,29,no,unknown,complete,acei k-supplement
+C15,5.1,45,no,hemolyzed,complete,
+C16,6.1,,unknown,unknown,partial,
+C17,,,unknown,unknown,partial,
+C18,6.1,28,yes,hemolyzed,complete,arb k-supplement
+C19,5.8,28,no,hemolyzed,complete,arb k-sparing
+C20,4.8,29,no,clear,partial,arb k-sparing
+C21,4.8,29,no,clear,partial,arb
+C22,6.7,28,no,clear,complete,
+C23,4.8,29,no,clear,complete,arb k-sparing arb
+C24,4.8,,no,clear,complete,arb k-sparing
